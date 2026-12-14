@@ -29,7 +29,8 @@
     "dist",
     "src",
     "holdbar.css",
-    "docs"
+    "docs",
+    "CHANGELOG.md"
   ],
   "workspaces": [
     "."

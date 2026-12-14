@@ -1,4 +1,4 @@
-# react-holdbar
+# React Holdbar
 
 `react-holdbar` adds a loading bar to the top of your React app. Mount `Holdbar.Hold` while something is loading, wherever it makes sense in your component tree. The bar opens when the first hold appears and closes after the last one disappears. It can also appear before hydration: the stylesheet detects holds in the page without waiting for JavaScript.
 
