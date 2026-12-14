@@ -8,12 +8,12 @@ import "react-holdbar/holdbar.css";
 
 ## Custom properties
 
-| Property                   | Default                             |                                           |
-| -------------------------- | ----------------------------------- | ----------------------------------------- |
-| `--holdbar-height`         | `2px`                               | the height of the bar                     |
-| `--holdbar-fill-duration`  | `12s`                               | how long the fill takes to reach 90%      |
-| `--holdbar-shine-duration` | `1.6s`                              | how long the shine takes to cross the bar |
-| `--holdbar-shine`          | `currentColor` mixed with 45% white | the color of the shine                    |
+| Property                   | Type       | Required | Default                                       |                                           |
+| -------------------------- | ---------- | -------- | --------------------------------------------- | ----------------------------------------- |
+| `--holdbar-height`         | `<length>` |          | `2px`                                         | the height of the bar                     |
+| `--holdbar-fill-duration`  | `<time>`   |          | `12s`                                         | how long the fill takes to reach 90%      |
+| `--holdbar-shine-duration` | `<time>`   |          | `1.6s`                                        | how long the shine takes to cross the bar |
+| `--holdbar-shine`          | `<color>`  |          | `color-mix(in srgb, currentColor 45%, white)` | the color of the shine                    |
 
 Set them in CSS on `[data-holdbar]`, or through the `height` and `fillDuration` props.
 
@@ -25,10 +25,10 @@ Set them in CSS on `[data-holdbar]`, or through the `height` and `fillDuration` 
 
 ## Animations
 
-| When        | Animation                                                                                                                                                         |
-| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `loading`   | `holdbar-fill`: from 0 to 90% of the width over `--holdbar-fill-duration`, fast at first then slower, and `holdbar-shine` looping over `--holdbar-shine-duration` |
-| `finishing` | `holdbar-finish`: the bar completes to full width in 200ms, stays opaque, then fades out by 450ms                                                                 |
+| When        | Animation                                                                                                                                                                                            |
+| ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `loading`   | the bar fades in over 100ms; `holdbar-fill` grows it from 0 to 90% of the width over `--holdbar-fill-duration`, fast at first then slower, and `holdbar-shine` loops over `--holdbar-shine-duration` |
+| `finishing` | the fill and the shine stop, the bar completes to full width in 200ms, and `holdbar-finish` keeps it opaque until 55% of its 450ms, then fades it out                                                |
 
 - The bar opens on `[data-holdbar-state="loading"]`, and also on `:root:has([data-holdbar-hold])`, which works without JavaScript, before hydration. Neither applies during `finishing`.
 - The end of `holdbar-finish` moves the state on: renaming or removing that animation leaves the bar stuck in `finishing`.

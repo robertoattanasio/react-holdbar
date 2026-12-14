@@ -4,7 +4,7 @@
 
 Package: [npmjs.com/package/react-holdbar](https://www.npmjs.com/package/react-holdbar)
 
-Documentation: [react-holdbar.robertoattanasio.com](https://react-holdbar.robertoattanasio.com)
+Documentation: [dev.robertoattanasio.com/en/react-holdbar](https://dev.robertoattanasio.com/en/react-holdbar)
 
 ## Installation
 
@@ -32,8 +32,8 @@ import { Holdbar } from "react-holdbar";
 
 The package includes the bar, the hold that keeps it open, and the stylesheet that draws it. The guides explain each part in more detail:
 
-- [Holdbar](./docs/holdbar.md)
-- [Holdbar.Hold](./docs/hold.md)
+- [Holdbar](./docs/holdbar.md): the bar, mounted once near the root
+- [Holdbar.Hold](./docs/hold.md): keeps the bar open while it's mounted
 - [States](./docs/states.md): how the bar moves from one state to the next
 - [Stylesheet](./docs/stylesheet.md): custom properties, animations, reduced motion, view transitions
 
