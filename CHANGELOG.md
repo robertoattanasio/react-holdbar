@@ -1,5 +1,11 @@
 # react-holdbar
 
+## 1.0.2
+
+### Patch Changes
+
+- 40d8b8a: `--holdbar-height` and `--holdbar-fill-duration` written in `style` are no longer dropped: `style` is applied after the `height` and `fillDuration` props, and wins over them.
+
 ## 1.0.1
 
 ### Patch Changes
