@@ -27,6 +27,7 @@
   "types": "./dist/index.d.ts",
   "files": [
     "dist",
+    "index.ts",
     "src",
     "holdbar.css",
     "docs",

@@ -2,8 +2,8 @@
 
 import type { CSSProperties } from "react";
 
-import { useHoldbar } from "../../hooks/use-holdbar.js";
-import type { HoldbarProps } from "./type.js";
+import { useHoldbar, useHoldbarHold } from "./holdbar.hook.js";
+import type { HoldbarHoldProps, HoldbarProps } from "./holdbar.type.js";
 
 export const HoldbarClient = ({
   height,
@@ -22,9 +22,9 @@ export const HoldbarClient = ({
       {...rest}
       style={
         {
-          ...style,
           "--holdbar-height": height === undefined ? undefined : `${height}px`,
           "--holdbar-fill-duration": fillDuration === undefined ? undefined : `${fillDuration}ms`,
+          ...style,
         } as CSSProperties
       }
       onAnimationEnd={(event) => {
@@ -39,4 +39,10 @@ export const HoldbarClient = ({
       {children}
     </div>
   );
+};
+
+export const HoldbarHold = ({ delay = 0 }: HoldbarHoldProps) => {
+  const isHeld = useHoldbarHold(delay);
+
+  return <span hidden data-holdbar-hold={isHeld ? "" : undefined} />;
 };

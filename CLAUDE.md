@@ -13,19 +13,13 @@ Read the relevant doc before changing the package. When behavior, a prop, a stat
 
 ```
 holdbar.css                 the bar, at the package root
+index.ts                    the only barrel
 src/
-  index.ts                  the only barrel
-  components/holdbar/
-    holdbar.tsx             the bar, and its Hold part
-    holdbar-client.tsx      the part of the bar that needs the browser
-    holdbar-hold.tsx        the hold
-    type.ts                 the props
-  hooks/
-    use-holdbar.ts          reads the state, sets minVisible
-    use-holdbar-hold.ts     registers a hold while mounted
-  store/
-    holdbar-store.ts        the state machine
-    type.ts                 the state
+  holdbar.tsx               the bar, and its Hold part
+  holdbar.client.tsx        the two parts that need the browser: the bar and the hold
+  holdbar.hook.ts           useHoldbar reads the state, useHoldbarHold registers a hold
+  holdbar.store.ts          the state machine
+  holdbar.type.ts           the props and the state
 ```
 
 Components hold the UI, hooks connect them to the store, the store holds the logic.
@@ -34,7 +28,7 @@ Components hold the UI, hooks connect them to the store, the store holds the log
 
 | What         | Convention         | Example                |
 | ------------ | ------------------ | ---------------------- |
-| folder, file | kebab-case         | `hooks/use-holdbar.ts` |
+| folder, file | kebab-case, then the role | `holdbar.client.tsx` |
 | component    | `Holdbar*`         | `HoldbarClient`        |
 | part         | `Holdbar.Part`     | `Holdbar.Hold`         |
 | hook         | `useHoldbar*`      | `useHoldbarHold`       |

@@ -18,7 +18,7 @@ Types: `HoldbarHoldProps`.
 - On mount it adds a hold, on unmount it removes it. Holds are counted: the bar closes when the last one is gone.
 - With `delay`, the hold counts only once the delay has passed. Unmounted earlier, it never counted: a load faster than the delay never shows the bar. Once it counts, it acts as a hold mounted at that moment.
 - `data-holdbar-hold` is on the `span` only while the hold counts. With a `delay` of `0` it is there from the first render, server HTML included; with a longer `delay` it is added after the wait, so the bar doesn't open before hydration.
-- Changing `delay` while mounted removes the hold and starts again with the new delay.
+- `delay` is read when the hold mounts: write it once. To use another delay, mount another hold.
 - Holds register in a layout effect, so the bar reacts before the browser paints.
 - Before hydration, the stylesheet opens the bar by itself as soon as a `[data-holdbar-hold]` is in the page. This covers server-rendered and streamed HTML.
 - It can sit anywhere in the tree, inside or outside the `Holdbar`.

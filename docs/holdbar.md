@@ -29,7 +29,7 @@ Types: `HoldbarProps`.
 - Renders a `<div aria-hidden>`. The bar itself is its `::before`, drawn by the [stylesheet](./stylesheet.md).
 - The bar is painted with `currentColor`: set `color` on it, with `style` or a class.
 - `height` and `fillDuration` only set custom properties. Left out, the stylesheet's defaults apply, `2px` and `12s`, or the values set in your CSS.
-- In `style`, `--holdbar-height` and `--holdbar-fill-duration` are always replaced by the props, even when the props are left out: set them in a stylesheet or through the props.
+- `--holdbar-height` and `--holdbar-fill-duration` can also be written in `style`: `style` is applied after the props, so there they win over `height` and `fillDuration`.
 - The rest of `style` is kept, and so is `onAnimationEnd`: it is called after the bar has handled the event.
 - `aria-hidden` and the `data-holdbar-*` attributes are set by the bar and win over the same props.
 - `children` are rendered inside the `<div>`.

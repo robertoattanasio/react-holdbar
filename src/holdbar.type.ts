@@ -10,3 +10,5 @@ export type HoldbarProps = ComponentProps<"div"> & {
 export type HoldbarHoldProps = {
   delay?: number;
 };
+
+export type HoldbarState = "idle" | "loading" | "finishing";

@@ -1,4 +1,4 @@
-import type { HoldbarState } from "./type.js";
+import type { HoldbarState } from "./holdbar.type.js";
 
 let state: HoldbarState = "idle";
 let holds = 0;
