@@ -1,5 +1,11 @@
 # react-holdbar
 
+## 1.0.3
+
+### Patch Changes
+
+- 218b120: Shared tooling: the scripts, the Prettier and ESLint configs and the release workflow now come from `@robertoattanasio/tools`.
+
 ## 1.0.2
 
 ### Patch Changes
