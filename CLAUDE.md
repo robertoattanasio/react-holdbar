@@ -2,10 +2,14 @@
 
 A top loading bar for React that lives mostly in CSS: mount a `Holdbar.Hold` wherever something is loading, and the bar stays open until the last one is gone. Public package on npm.
 
+## Shared rules
+
+What every package shares is written once, in `node_modules/@robertoattanasio/tools/docs/`: [code.md](./node_modules/@robertoattanasio/tools/docs/code.md), [package.md](./node_modules/@robertoattanasio/tools/docs/package.md), [release.md](./node_modules/@robertoattanasio/tools/docs/release.md). Read them first. Below, only what is true in this package.
+
 ## Docs
 
 - [README.md](./README.md): install, links to the docs.
-- [docs/](./docs/): [holdbar.md](./docs/holdbar.md), [hold.md](./docs/hold.md), [states.md](./docs/states.md), [stylesheet.md](./docs/stylesheet.md), plus [scripts.md](./docs/scripts.md) and [release.md](./docs/release.md).
+- [docs/](./docs/): [holdbar.md](./docs/holdbar.md), [hold.md](./docs/hold.md), [states.md](./docs/states.md), [stylesheet.md](./docs/stylesheet.md).
 
 Read the relevant doc before changing the package. When behavior, a prop, a state or the stylesheet changes, update its doc in the same change.
 
@@ -26,15 +30,15 @@ Components hold the UI, hooks connect them to the store, the store holds the log
 
 ## Naming
 
-| What         | Convention         | Example                |
-| ------------ | ------------------ | ---------------------- |
+| What         | Convention                | Example              |
+| ------------ | ------------------------- | -------------------- |
 | folder, file | kebab-case, then the role | `holdbar.client.tsx` |
-| component    | `Holdbar*`         | `HoldbarClient`        |
-| part         | `Holdbar.Part`     | `Holdbar.Hold`         |
-| hook         | `useHoldbar*`      | `useHoldbarHold`       |
-| props type   | `<Component>Props` | `HoldbarProps`         |
-| store        | UPPER_SNAKE_CASE   | `HOLDBAR_STORE`        |
-| attribute    | `data-holdbar*`    | `data-holdbar-state`   |
+| component    | `Holdbar*`                | `HoldbarClient`      |
+| part         | `Holdbar.Part`            | `Holdbar.Hold`       |
+| hook         | `useHoldbar*`             | `useHoldbarHold`     |
+| props type   | `<Component>Props`        | `HoldbarProps`       |
+| store        | UPPER_SNAKE_CASE          | `HOLDBAR_STORE`      |
+| attribute    | `data-holdbar*`           | `data-holdbar-state` |
 
 ## Store
 
@@ -63,6 +67,4 @@ Components hold the UI, hooks connect them to the store, the store holds the log
 
 ## Conventions
 
-- Relative imports end in `.js`, types are imported with `import type`.
 - React and React DOM are peer dependencies. No other dependencies.
-- No comments in the code unless asked.
