@@ -37,6 +37,10 @@ The package includes the bar, the hold that keeps it open, and the stylesheet th
 - [States](./docs/states.md): how the bar moves from one state to the next
 - [Stylesheet](./docs/stylesheet.md): custom properties, animations, reduced motion, view transitions
 
+## Contributing
+
+See the [contributing guide](https://github.com/robertoattanasio/.github/blob/master/CONTRIBUTING.md): how to report a bug, write an issue and submit a pull request.
+
 ## License
 
 [MIT](./LICENSE)
