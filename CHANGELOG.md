@@ -1,5 +1,11 @@
 # react-holdbar
 
+## 1.0.4
+
+### Patch Changes
+
+- 4c1200a: Docs: the rules for agents move to `AGENTS.md`, and the README links the contributing guide.
+
 ## 1.0.3
 
 ### Patch Changes
